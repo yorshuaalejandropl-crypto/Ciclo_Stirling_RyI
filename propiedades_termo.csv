@@ -1,0 +1,26 @@
+Propiedad,Valor,Unidad,Fuente
+T_H media,530.5,K,datos
+T_L media,354.6,K,datos
+p_mean,101512,Pa,datos
+f_mean,5.15,Hz,datos
+Masa de gas (m),0.0193,g,pV=mRT
+V_sw,115.45,cm3,geometria
+V_dead,7.50,cm3,geometria
+V_desp,577.27,cm3,geometria
+epsilon (r_cmp),16.394,,geometria
+"P1 (T_L, V_max)",15965,Pa,ciclo ideal
+"P2 (T_L, V_min)",261735,Pa,ciclo ideal
+"P3 (T_H, V_min)",391590,Pa,ciclo ideal
+"P4 (T_H, V_max)",23886,Pa,ciclo ideal
+W_ideal/ciclo,2723.9437,mJ,sec 2.3.9
+P_ideal,14040.6916,mW,sec 2.3.9
+W_continuo/ciclo,17.4082,mJ,sec 2.4
+P_continua,89.7314,mW,sec 2.4
+W_real/ciclo,N/A (P resolucion insuficiente),mJ,datos
+P_real,N/A (P resolucion insuficiente),mW,datos
+P_Beale (B_n=0.015),906.1661,mW,Beale
+P_media_teorica,23593,Pa,ec 2.142
+Eta_Carnot,33.16,%,termodinamica
+Variacion P-P real,1310,Pa,datos
+V_min estimado,16.90,cm3,datos
+V_max estimado,35.19,cm3,datos
